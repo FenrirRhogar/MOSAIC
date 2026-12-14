@@ -87,3 +87,5 @@ builds of MOSAIC, provided the complete corresponding source is made available
 to recipients under the same licence.
 
 © Ioannis Bouritis.
+
+Developed with the help of LLM coding tools.
